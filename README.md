@@ -126,3 +126,13 @@ Through this project, I explored:
 
 
 AI-powered automation systems can help founders, product teams, and strategy teams efficiently consume market information and convert raw news into structured strategic intelligence.
+
+---
+
+## Contributors
+
+This project was developed collaboratively as an AI-powered founder intelligence and workflow automation project.
+
+### Team
+* **Avishkar Chavan** — AI pipeline integration and automation development
+* **Mohammed Sufiyan K M** — Workflow architecture, workflow optimization, documentation, and testing
